@@ -1,0 +1,16 @@
+# FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# TTS - Kokoro ONNX
+kokoro-onnx
+
+# STT - Faster Whisper
+faster-whisper
+
+# Audio
+soundfile
+numpy
+librosa
